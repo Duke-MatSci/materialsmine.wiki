@@ -1,1 +1,1 @@
-(c) 2014 - 2021 MaterialsMiine Project. All Rights Reserved.
+(c) 2014 - 2021 MaterialsMiine Project.
