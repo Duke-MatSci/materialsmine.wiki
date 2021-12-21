@@ -1,0 +1,1 @@
+(c) 2014 - 2021 MaterialsMiine Project. All Rights Reserved.
