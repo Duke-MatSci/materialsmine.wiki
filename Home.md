@@ -2,6 +2,7 @@
 Open-source repository for nanocomposite data (NanoMine), and mechanical metamaterials data (Metamine).
 
 ## Contact Info
+* Tolulomo Fateye (tolulomofateye@gmail.com)
 * Marc Palmeri (mjpalmeri@gmail.com)
 * Jamie McCusker (mccusj2@rpi.edu)
 
